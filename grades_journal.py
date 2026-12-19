@@ -1,5 +1,5 @@
 # Class grades journal 
-# Enter grades from 1 to 5 ,enter 0 to finish 
+# Enter grades from 1 to 5, enter 0 to finish 
 a=int(input("Enter a grade: "))
 grades=[]
 while a!=0:
